@@ -1,0 +1,40 @@
+{
+  "imager": {
+    "latest_version": "2.0.6",
+    "url": "https://www.raspberrypi.com/software/",
+    "devices": [
+      {
+        "name": "Raspberry Pi 5",
+        "description": "Raspberry Pi 5, 500 / 500+, and Compute Module 5",
+        "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_5.png",
+        "tags": ["pi5-64bit", "pi5-32bit"],
+        "matching_type": "exclusive",
+        "default": true
+      },
+      {
+        "name": "No filtering",
+        "description": "Show every possible image",
+        "tags": [],
+        "matching_type": "inclusive"
+      }
+    ]
+  },
+  "os_list": [
+    {
+      "name": "Potato OS (Lite Test)",
+      "description": "Potato OS test image for Raspberry Pi with first-boot configuration support.",
+      "website": "https://github.com/slomin/potato-test",
+      "icon": "https://raw.githubusercontent.com/raspberrypi/rpi-imager/qml/src/icons/os_raspberry_pi.svg",
+      "release_date": "2026-02-23",
+      "url": "https://github.com/slomin/potato-test/releases/download/potato-lite-20260223-115438/potato-lite-20260223-115438.img.xz",
+      "image_download_size": 667678180,
+      "image_download_sha256": "2d9133a90cbea9d29cb704e9166108bab96ebc925a775d2d6f7d5072b497ec9f",
+      "extract_size": 3397386240,
+      "extract_sha256": "60b45c25fe1c531c4d35c6bb832ea836c817166c00d5a6eca768b0604ba64c8c",
+      "init_format": "cloudinit-rpi",
+      "devices": ["pi5-64bit", "pi5-32bit"],
+      "matching_type": "exclusive",
+      "architecture": "armv8"
+    }
+  ]
+}
