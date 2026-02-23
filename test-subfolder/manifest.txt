@@ -1,0 +1,2 @@
+name=potato-test
+purpose=public-push-validation
