@@ -4,9 +4,17 @@
     "url": "https://www.raspberrypi.com/software/",
     "devices": [
       {
+        "name": "Raspberry Pi 5",
+        "description": "Raspberry Pi 5, 500 / 500+, and Compute Module 5",
+        "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_5.png",
+        "tags": ["pi5-64bit", "pi5-32bit"],
+        "matching_type": "exclusive",
+        "default": true
+      },
+      {
         "name": "No filtering",
+        "description": "Show every possible image",
         "tags": [],
-        "default": true,
         "matching_type": "inclusive"
       }
     ]
@@ -24,7 +32,9 @@
       "extract_size": 3397386240,
       "extract_sha256": "60b45c25fe1c531c4d35c6bb832ea836c817166c00d5a6eca768b0604ba64c8c",
       "init_format": "cloudinit-rpi",
-      "devices": []
+      "devices": ["pi5-64bit", "pi5-32bit"],
+      "matching_type": "exclusive",
+      "architecture": "armv8"
     }
   ]
 }
